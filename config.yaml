@@ -1,0 +1,53 @@
+# 全局配置
+global:
+  project_root: "./"  # 项目根目录
+
+# LLM 配置
+llm:
+  model_name: "qwen2.5:7b-instruct"
+  temperature: 0.1
+  num_ctx: 4096
+  ollama_base_url: "http://127.0.0.1:11434"
+
+# RAG 配置
+rag:
+  doc_folder: "./data/docs"          # 文档目录
+  embed_model: "nomic-embed-text"    # 嵌入模型
+  embed_timeout: 60                  # 嵌入超时（秒）
+  chunk_size: 400                    # 文本分块大小
+  chunk_overlap: 80                  # 分块重叠长度
+  top_k: 8                          # 检索TOP-K数量
+  kb_save_path: "./data/knowledge_base.npz"  # 知识库持久化路径
+  kb_meta_path: "./data/knowledge_meta.pkl"  # 知识库元数据路径
+
+# Code Runner 配置
+code_runner:
+  safe_modules: ["math", "random", "datetime", "json", "re", "string", "collections"]
+  work_dir: "./data/code_runner"     # 沙箱工作目录
+  timeout: 5                         # 代码执行超时（秒）
+  dangerous_patterns:
+    - "os\\.system"
+    - "os\\.popen"
+    - "subprocess"
+    - "sys\\.executable"
+    - "open\\("
+    - "os\\.open"
+    - "os\\.remove"
+    - "os\\.rmdir"
+    - "shutil"
+    - "os\\.mkdir"
+    - "eval\\("
+    - "exec\\("
+    - "compile\\("
+    - "socket"
+    - "requests"
+    - "urllib"
+    - "os\\.environ"
+    - "os\\.chdir"
+    - "sys\\.path"
+    - "multiprocessing"
+
+# Agent 配置
+agent:
+  max_steps: 5                       # 最大推理步数
+  max_history_turns: 10              # 最大保留对话轮数

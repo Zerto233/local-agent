@@ -1,0 +1,35 @@
+# Python 虚拟环境
+agent_env/
+env/
+venv/
+.venv/
+
+# IDE 配置
+.idea/
+.vscode/
+*.iml
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 数据文件（可选，如果希望别人自己构建知识库）
+# 如果希望保留知识库方便直接运行，可以注释掉下面两行
+# data/knowledge_base.npz
+# data/knowledge_meta.pkl
+
+# 大文件（绝对不要上传）
+OllamaSetup.exe
+*.zip
+*.7z
+*.rar
+
+# 日志文件
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
