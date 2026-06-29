@@ -30,6 +30,7 @@
 
 ## 📂 项目结构
 
+```
 AgentProject/
 ├── src/
 │ ├── agent.py # Agent 调度核心（ReAct 循环）
@@ -47,6 +48,9 @@ AgentProject/
 ├── 测试用例准备.md # 完整测试用例（18 个场景）
 ├── requirements.txt # Python 依赖清单
 └── README.md # 项目说明
+```
+
+
 
 ## 🚀 快速开始
 
